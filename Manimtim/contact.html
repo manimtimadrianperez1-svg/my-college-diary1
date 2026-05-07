@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me</title>
+<link rel="stylesheet" href="bat.css">
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #eef2f3, #dfe9f3);
+  color: #333;
+}
+
+header {
+  background: linear-gradient(to right, #222, #444);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background: #0078d7;
+  color: #fff;
+}
+
+.contact-hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.contact-hero h2 {
+  color: #0078d7;
+  margin-bottom: 10px;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.contact-details, .contact-form-box {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  width: 350px;
+}
+
+.contact-details h3,
+.contact-form-box h3 {
+  margin-top: 0;
+  color: #0078d7;
+  border-bottom: 2px solid #0078d7;
+  padding-bottom: 5px;
+}
+
+.contact-details p {
+  margin: 8px 0;
+}
+
+.contact-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #0078d7;
+}
+
+.btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #0078d7;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #005fa3;
+}
+
+footer {
+  text-align: center;
+  background: #111;
+  color: #bbb;
+  padding: 20px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .contact-details, .contact-form-box {
+    width: 100%;
+    max-width: 500px;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Contact Me</h1>
+  <nav>
+    <a href="exp.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="diary.html">Diary</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="contact-hero">
+  <h2>Let's Connect 🚀</h2>
+  <p>Feel free to reach out for collaborations, projects, or any tech-related opportunities.</p>
+</section>
+
+<section class="contact-container">
+
+  <div class="contact-details">
+    <h3>Contact Information</h3>
+    <p><strong>Email:</strong> manimtim.adrian.perez1@gmail.com</p>
+    <p><strong>Phone:</strong> +63 931 185 0064</p>
+    <p><strong>Location:</strong> Philippines</p>
+
+     <h3>Socials</h3>
+    <p>
+  <a href="https://github.com/manimtimadrianperez1-svg" target="_blank"> 💻 GitHub</a> | 
+  <a href="https://www.facebook.com/share/18VNh7KBap/" target="_blank"> 📘 Facebook</a>
+    </p>
+
+  </div>
+
+  <div class="contact-form-box">
+    <h3>Send Me a Message</h3>
+    <form class="contact-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+
+</section>
+
+<footer>
+  <p>&copy; 2026 My College Diary | Created by ADRIAN P. MANIMTIM</p>
+</footer>
+
+</body>
+</html>

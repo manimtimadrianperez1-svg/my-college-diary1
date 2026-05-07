@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My College Diary</title>
+<link rel="stylesheet" href="bat.css">
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #eef2f3, #dfe9f3);
+  color: #333;
+}
+
+header {
+  background: linear-gradient(to right, #222, #444);
+  color: white;
+  text-align: center;
+  padding: 20px 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background: #0078d7;
+  color: #fff;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #0078d7, #005fa3);
+  color: white;
+  border-radius: 0 0 40px 40px;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  margin-bottom: 15px;
+  color: whitesmoke;
+}
+
+.hero p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #222;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #444;
+}
+
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.card, .info-box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.card:hover, .info-box:hover {
+  transform: translateY(-5px);
+}
+
+.card {
+  max-width: 450px;
+  margin: auto;
+}
+
+.info-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.info-box {
+  width: 280px;
+}
+
+h2 {
+  color: #0078d7;
+  margin-bottom: 15px;
+}
+
+footer {
+  text-align: center;
+  background: #111;
+  color: #bbb;
+  padding: 20px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 2em;
+  }
+  .info-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>My College Diary</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="diary.html">Diary</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Welcome to My Journey 🚀</h2>
+  <p>Explore my experiences, challenges, and achievements as an IT student.</p>
+  <a href="diary.html" class="btn">Read My Diary</a>
+</section>
+
+<section class="about-preview">
+  <h2>About Me</h2>
+  <p>I am an IT student passionate about programming, web development, and technology. This website documents my growth and journey in college.</p>
+  <a href="about.html" class="btn">Learn More</a>
+</section>
+
+<section class="featured">
+  <h2>Latest Entry</h2>
+  <div class="card">
+    <h3>First Year in IT</h3>
+    <p>My college journey began with learning HTML, CSS, and programming fundamentals that built my foundation in IT.</p>
+    <a href="diary.html" class="btn">Read More</a>
+  </div>
+</section>
+
+<section class="info">
+  <h2>What You'll Find Here</h2>
+  <div class="info-container">
+    <div class="info-box">
+      <h3>💻 Projects</h3>
+      <p>Explore my coding projects and technical work.</p>
+    </div>
+    <div class="info-box">
+      <h3>📚 School Life</h3>
+      <p>Moments and experiences from my college journey.</p>
+    </div>
+    <div class="info-box">
+      <h3>🌟 Achievements</h3>
+      <p>Milestones and accomplishments I’ve reached.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 My College Diary | Created by ADRIAN P. MANIMTIM</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My College Diary</title>
+<link rel="stylesheet" href="bat.css">
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #eef2f3, #dfe9f3);
+  color: #333;
+}
+
+header {
+  background: linear-gradient(to right, #222, #444);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background: #0078d7;
+  color: #fff;
+}
+
+.diary-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.diary-entry h3{
+    text-align: center;
+}
+
+.diary-container h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #0078d7;
+  border-bottom: 2px solid #0078d7;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+.diary-container p.intro {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.diary-entry {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.diary-entry:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 18px rgba(0,0,0,0.2);
+}
+
+.diary-entry h3 {
+  color: #0078d7;
+  margin-top: 0;
+}
+
+.diary-entry p {
+  text-align: justify;
+  line-height: 1.6;
+}
+
+.diary-entry img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+footer {
+  text-align: center;
+  background: #111;
+  color: #bbb;
+  padding: 20px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+  .diary-container {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Diary Entries</h1>
+  <nav>
+    <a href="exp.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="diary.html">Diary</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="diary-container">
+  <h2>My College Journey 📝</h2>
+  <p class="intro">A timeline of my growth, experiences, and memories as an IT student.</p>
+
+  <!-- Example Diary Entry -->
+  <div class="diary-entry">
+    <h3>📅 First Day of College</h3>
+    <p>
+    My first day in college was filled with excitement and nervousness as I met new classmates 
+    and attended orientation. Walking into the campus for the first time felt overwhelming, 
+    but it was also inspiring to see the opportunities ahead. I got to know my professors, 
+    explored the facilities, and began building friendships that would become an important 
+    part of my journey. That day marked the start of a new chapter in my academic and personal growth.
+  </p>
+    <img src="images/rian1.jpg" alt="First Day of College">
+  </div>
+
+    <div class="diary-entry">
+    <h3>📅 IT Week</h3>
+      <p>
+    IT Week was one of the most memorable events of my first year. Together with my classmates, 
+    we prepared our booth and showcased creative projects that highlighted the role of technology 
+    in everyday life. The event was not only about presenting ideas but also about teamwork, 
+    collaboration, and learning how to communicate our passion for IT to others. It gave me 
+    confidence to share knowledge, improved my organizational skills, and strengthened my bond 
+    with peers as we worked toward a common goal.
+  </p>
+    <img src="images/rian12.jpg" alt="IT Week">
+    </div>
+
+    <div class="diary-entry">
+    <h3>📅 IT EXHIBIT</h3>
+    <p>Our IT Exhibit was an exciting opportunity to showcase creativity and technical skills. 
+    Together with my classmates, we prepared interactive displays and projects that highlighted 
+    the importance of technology in solving real-world problems. The event strengthened our 
+    teamwork, boosted confidence, and gave us a chance to share our passion for IT with others.</p>
+    <img src="images/rian6.jpg" alt="IT EXHIBIT">
+    </div>
+
+  <!-- Repeat for other entries -->
+</section>
+
+<footer>
+  <p>&copy; 2026 My College Diary | Created by ADRIAN P. MANIMTIM</p>
+</footer>
+
+</body>
+</html>
